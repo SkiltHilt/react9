@@ -1,0 +1,15 @@
+.div{
+    padding: 0 16px;
+}
+.table{
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+.tdLabel{
+    padding: 8px 24px 8px 0;
+    font-weight: bold;
+    vertical-align: top;
+}
+.tdValue{
+    padding: 8px 0;
+}
